@@ -6,5 +6,8 @@
   "item.tutorialmod.white_phosphorus": "White Phosphorus",
 
   "block.tutorialmod.chromodite_block": "Block of Chromodite",
-  "block.tutorialmod.raw_chromodite_block": "Block of Raw Chromodite"
+  "block.tutorialmod.raw_chromodite_block": "Block of Raw Chromodite",
+
+  "creativetab.tutorialmod.special_minerals": "Special Minerals",
+  "creativetab.tutorialmod.special_minerals_blocks": "Special Minerals Blocks"
 }

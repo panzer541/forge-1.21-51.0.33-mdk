@@ -1,3 +1,7 @@
+/**
+ * Panzer541
+ */
+
 package net.panzer.tutorialmod.block;
 
 import net.minecraft.world.item.BlockItem;
@@ -58,7 +62,7 @@ public class ModBlocks {
 
     /**
      * This method associates the class' DeferredRegister with the specified IEventBus
-     * @param eventBus as the IEventBus to register the blockstates.
+     * @param eventBus as the IEventBus to register the blocks.
      */
     public static void register(IEventBus eventBus){
         BLOCKS.register(eventBus);

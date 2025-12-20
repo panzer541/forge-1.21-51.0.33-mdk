@@ -1,3 +1,7 @@
+/**
+ * Panzer541
+ */
+
 package net.panzer.tutorialmod.item;
 
 import net.minecraft.world.item.Item;
