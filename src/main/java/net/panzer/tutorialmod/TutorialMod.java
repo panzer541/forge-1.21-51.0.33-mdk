@@ -15,6 +15,7 @@ import net.minecraftforge.fml.config.ModConfig;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import net.panzer.tutorialmod.block.ModBlocks;
 import net.panzer.tutorialmod.item.ModItems;
 import org.slf4j.Logger;
 
@@ -32,8 +33,9 @@ public class TutorialMod
     {
         IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
 
-        //This registers the items with the created bus for the mod.
+        //This registers the items and blockstates with the created bus for the mod.
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
 
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
@@ -69,6 +71,16 @@ public class TutorialMod
             event.accept(ModItems.RED_PHOSPHORUS);
             event.accept(ModItems.BLACK_PHOSPHORUS);
             event.accept(ModItems.WHITE_PHOSPHORUS);
+        }
+
+        //Add blocks to building blocks tab
+        if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS){
+            event.accept(ModBlocks.CHROMODITE_BLOCK);
+        }
+
+        //Add blocks to natural blocks tab
+        if(event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS){
+            event.accept(ModBlocks.RAW_CHROMODITE_BLOCK);
         }
     }
 

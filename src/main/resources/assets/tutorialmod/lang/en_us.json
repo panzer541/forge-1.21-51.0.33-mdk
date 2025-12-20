@@ -3,5 +3,8 @@
   "item.tutorialmod.raw_chromodite": "Raw Chromodite",
   "item.tutorialmod.red_phosphorus": "Red Phosphorus",
   "item.tutorialmod.black_phosphorus": "Black Phosphorus",
-  "item.tutorialmod.white_phosphorus": "White Phosphorus"
+  "item.tutorialmod.white_phosphorus": "White Phosphorus",
+
+  "block.tutorialmod.chromodite_block": "Block of Chromodite",
+  "block.tutorialmod.raw_chromodite_block": "Block of Raw Chromodite"
 }
