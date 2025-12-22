@@ -45,6 +45,8 @@ public class ModCreativeModeTabs {
                     .displayItems((itemDisplayParameters, tabOutput) -> {
                         tabOutput.accept(ModBlocks.CHROMODITE_BLOCK.get());
                         tabOutput.accept(ModBlocks.RAW_CHROMODITE_BLOCK.get());
+                        tabOutput.accept(ModBlocks.CHROMODITE_ORE.get());
+                        tabOutput.accept(ModBlocks.CHROMODITE_DEEPSLATE_ORE.get());
                         tabOutput.accept(ModBlocks.RED_PHOSPHORUS_BLOCK.get());
                         tabOutput.accept(ModBlocks.WHITE_PHOSPHORUS_BLOCK.get());
                         tabOutput.accept(ModBlocks.BLACK_PHOSPHORUS_BLOCK.get());

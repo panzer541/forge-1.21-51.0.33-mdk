@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tutorialmod:chromodite_block",
+    "tutorialmod:raw_chromodite_block",
+    "tutorialmod:chromodite_ore",
+    "tutorialmod:chromodite_deepslate_ore"
+  ]
+}
