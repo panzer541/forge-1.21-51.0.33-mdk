@@ -30,6 +30,9 @@ public class ModCreativeModeTabs {
                     .displayItems((itemDisplayParameters, tabOutput) -> {
                         tabOutput.accept(ModItems.CHROMODITE.get());
                         tabOutput.accept(ModItems.RAW_CHROMODITE.get());
+                        tabOutput.accept(ModItems.RED_PHOSPHORUS.get());
+                        tabOutput.accept(ModItems.WHITE_PHOSPHORUS.get());
+                        tabOutput.accept(ModItems.BLACK_PHOSPHORUS.get());
                     }).build());
 
     //Notice the added withTabsBefore method specifies what tabs to load before.
@@ -42,6 +45,9 @@ public class ModCreativeModeTabs {
                     .displayItems((itemDisplayParameters, tabOutput) -> {
                         tabOutput.accept(ModBlocks.CHROMODITE_BLOCK.get());
                         tabOutput.accept(ModBlocks.RAW_CHROMODITE_BLOCK.get());
+                        tabOutput.accept(ModBlocks.RED_PHOSPHORUS_BLOCK.get());
+                        tabOutput.accept(ModBlocks.WHITE_PHOSPHORUS_BLOCK.get());
+                        tabOutput.accept(ModBlocks.BLACK_PHOSPHORUS_BLOCK.get());
                     }).build());
 
 

@@ -37,8 +37,23 @@ public class ModBlocks {
                     .strength(3f)
                     .requiresCorrectToolForDrops()));
 
+    public static final RegistryObject<Block> RED_PHOSPHORUS_BLOCK = registerBlock("red_phosphorus_block",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(3f)
+                    .requiresCorrectToolForDrops()));
+
+    public static final RegistryObject<Block> WHITE_PHOSPHORUS_BLOCK = registerBlock("white_phosphorus_block",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(3f)
+                    .requiresCorrectToolForDrops()));
+
+    public static final RegistryObject<Block> BLACK_PHOSPHORUS_BLOCK = registerBlock("black_phosphorus_block",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(3f)
+                    .requiresCorrectToolForDrops()));
+
     /**
-     * This method register the physical block in the DeferredRegister of blockstates.
+     * This method register the physical block in the DeferredRegister of blocks.
      * @param name as the name of the block.
      * @param block as an instance of the Supplier interface.
      * @return a RegistryObject<T> (a block).
@@ -51,7 +66,7 @@ public class ModBlocks {
     }
 
     /**
-     * This method is a helper method used to register blockstates in the Items Register.
+     * This method is a helper method used to register blocks in the Items Register.
      * @param name as the name of the block
      * @param block as a RegistryObject<T> representing the block.
      * @param <T> as a generic class extending the Block class

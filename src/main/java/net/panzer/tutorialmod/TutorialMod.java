@@ -69,24 +69,7 @@ public class TutorialMod
      */
     private void addCreative(BuildCreativeModeTabContentsEvent event)
     {
-        //Adds items to ingredients tab
-        if(event.getTabKey() == CreativeModeTabs.INGREDIENTS){
-            event.accept(ModItems.CHROMODITE);
-            event.accept(ModItems.RAW_CHROMODITE);
-            event.accept(ModItems.RED_PHOSPHORUS);
-            event.accept(ModItems.BLACK_PHOSPHORUS);
-            event.accept(ModItems.WHITE_PHOSPHORUS);
-        }
 
-        //Add blocks to building blocks tab
-        if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS){
-            event.accept(ModBlocks.CHROMODITE_BLOCK);
-        }
-
-        //Add blocks to natural blocks tab
-        if(event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS){
-            event.accept(ModBlocks.RAW_CHROMODITE_BLOCK);
-        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
